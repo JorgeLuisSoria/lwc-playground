@@ -1,0 +1,13 @@
+<template>
+    <lightning-card icon-name="standard:account" variant="base" title="Conditional Rendering Example">
+        <lightning-input 
+          type="toggle" 
+          label="Change Condition" 
+          name="change condition"
+          checked={conditional}
+          onclick={toggleHandler}      
+        ></lightning-input>
+        <div if:true={conditional}>The conditional is {conditional}</div>
+        <div if:false={conditional}>The conditional is {conditional}</div>
+    </lightning-card>
+</template>

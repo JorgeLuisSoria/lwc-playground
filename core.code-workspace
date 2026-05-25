@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "c:/Users/jorge/OneDrive/Documentos/LWC Playground"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": [
+      "c:/Users/jorge/OneDrive/Documentos/LWC Playground"
+    ],
+    "eslint.validate": [
+      "javascript",
+      "typescript"
+    ],
+    "eslint.options": {
+      "overrideConfigFile": "c:\\Users\\jorge\\OneDrive\\Documentos\\LWC Playground\\.eslintrc.json"
+    }
+  }
+}

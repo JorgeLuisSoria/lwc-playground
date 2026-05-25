@@ -1,0 +1,32 @@
+<template>
+    <template lwc:if={showForm}>
+        <lightning-card title="Employee Information Form">
+            <div class="slds-m-around_medium">
+                <lightning-input label="Enter Name" value={name} onchange={nameHandler}></lightning-input>
+                <lightning-input label="Enter Age" value={age} onchange={ageHandler}></lightning-input>
+                <lightning-input label="Enter Salary" value={salary} onchange={salaryHandler}></lightning-input>
+                <lightning-button 
+                  variant="brand"
+                  label="Submit" 
+                  onclick={submitInfo} 
+                  class="slds-m-top_medium" 
+                ></lightning-button>
+            </div>
+        </lightning-card>
+    </template>
+    <template lwc:else>
+        <lightning-card title="Employee Details">
+            <div class="slds-m-around_medium">
+                <p>Employee Name: {name}</p>
+                <p>Employee Age: {age}</p>
+                <p>Employee Salary: {salary}</p>
+            </div>
+            <lightning-button 
+              variant="destructive"
+              label="Clear" 
+              onclick={clearDetails}
+              class="slds-m-top_medium" 
+            ></lightning-button>
+        </lightning-card>
+    </template>
+</template>
